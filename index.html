@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TitanPC - Optimización y soporte técnico remoto</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Montserrat:wght@300;400;600&display=swap">
+</head>
+<body>
+  <div class="particles" id="particles"></div>
+  <div class="top-right-btn">
+    <div class="gamer-carousel-container">
+      <div class="gamer-carousel">
+        <button class="carousel-arrow left" id="carousel-left"><i class="fas fa-chevron-left"></i></button>
+        <img src="Assets/ProductosGamers.jpg" alt="Producto Gamer" class="carousel-img" id="carousel-img">
+        <button class="carousel-arrow right" id="carousel-right"><i class="fas fa-chevron-right"></i></button>
+      </div>
+      <a href="javascript:void(0)" class="btn gamer-btn" id="gamer-buy-btn" data-service="COMPRAR PRODUCTOS GAMERS">COMPRAR PRODUCTOS GAMERS</a>
+    </div>
+  </div>
+  
+  <div class="container">
+    <header>
+      <div class="logo">
+        <img src="Assets/Icono.ico" alt="TitanPC Logo">
+      </div>
+      <p class="subtitle">Optimización y soporte técnico remoto para tu PC</p>
+    </header>
+    
+    <div class="services-grid">
+      <div class="service-card">
+        <img src="Assets/Optimización completa de PC.png" alt="Optimización completa de PC">
+        <h3 class="service-title">Optimización completa de PC</h3>
+        <p>Mejoramos el rendimiento general de tu PC eliminando archivos innecesarios y optimizando el sistema.</p>
+        <a href="https://wa.me/59893549715?text=Hola%20estoy%20interesado%20en%20este%20producto" class="btn service-btn" data-service="Optimización completa de PC">Solicitar</a>
+      </div>
+      
+      <div class="service-card">
+        <img src="Assets/Actualización de drivers.png" alt="Actualización de drivers">
+        <h3 class="service-title">Actualización de drivers</h3>
+        <p>Instalamos y configuramos los últimos controladores para todos tus dispositivos y hardware.</p>
+        <a href="https://wa.me/59893549715?text=Hola%20estoy%20interesado%20en%20este%20producto" class="btn service-btn" data-service="Actualización de drivers">Solicitar</a>
+      </div>
+      
+      <div class="service-card">
+        <img src="Assets/Mejora de rendimiento (+FPS).png" alt="Mejora de rendimiento (+FPS)">
+        <h3 class="service-title">Mejora de rendimiento (+FPS)</h3>
+        <p>Optimizamos tu equipo para obtener el máximo rendimiento en juegos y aplicaciones gráficas.</p>
+        <a href="https://wa.me/59893549715?text=Hola%20estoy%20interesado%20en%20este%20producto" class="btn service-btn" data-service="Mejora de rendimiento (+FPS)">Solicitar</a>
+      </div>
+      
+      <div class="service-card">
+        <img src="Assets/Instalación de Office.png" alt="Instalación de Office">
+        <h3 class="service-title">Instalación de Office</h3>
+        <p>Configuramos Microsoft Office y otras suites ofimáticas en tu ordenador de manera profesional.</p>
+        <a href="https://wa.me/59893549715?text=Hola%20estoy%20interesado%20en%20este%20producto" class="btn service-btn" data-service="Instalación de Office">Solicitar</a>
+      </div>
+      
+      <div class="service-card">
+        <img src="Assets/Asistencia técnica completa.png" alt="Asistencia técnica completa">
+        <h3 class="service-title">Asistencia técnica completa</h3>
+        <p>Solucionamos cualquier problema de software o configuración con asistencia remota personalizada.</p>
+        <a href="https://wa.me/59893549715?text=Hola%20estoy%20interesado%20en%20este%20producto" class="btn service-btn" data-service="Asistencia técnica completa">Solicitar</a>
+      </div>
+      
+      <div class="service-card">
+        <img src="Assets/Otro Problema.png" alt="Otro problema">
+        <h3 class="service-title">Otro problema</h3>
+        <p>¿Tienes un problema específico? Contáctanos para una solución personalizada a tu necesidad.</p>
+        <a href="https://wa.me/59893549715?text=Hola%20estoy%20interesado%20en%20este%20producto" class="btn service-btn" data-service="Otro problema">Consultar</a>
+      </div>
+    </div>
+  </div>
+  
+  <footer>
+    <div class="container">
+      <p class="footer-text">TitanPC © 2025 – Asistencia Técnica Remota</p>
+      <div class="social-icons">
+  <a href="https://wa.me/59893549715" id="whatsapp-link" target="_blank"><i class="fab fa-whatsapp"></i></a>
+  <a href="mailto:titanpc.uy@gmail.com" id="email-link" target="_blank"><i class="fas fa-envelope"></i></a>
+  <a href="https://www.instagram.com/diriak.ux?igsh=MXQ2Z2t1dnZmcDllcQ==" id="instagram-link" target="_blank"><i class="fab fa-instagram"></i></a>
+      </div>
+    </div>
+  </footer>
+  
+  <div class="settings-btn" id="settings-btn">
+    <i class="fas fa-cog"></i>
+  </div>
+  
+  <div class="modal" id="settings-modal">
+    <div class="modal-content">
+      <span class="modal-close" id="modal-close">&times;</span>
+      <h2>Configuración</h2>
+      
+      <div class="form-group">
+        <label for="whatsapp-number">Número de WhatsApp (con código de país)</label>
+        <input type="text" id="whatsapp-number" placeholder="Ej: 5491123456789">
+      </div>
+      
+      <div class="form-group">
+        <label for="email-address">Correo electrónico</label>
+        <input type="email" id="email-address" placeholder="Ej: contacto@titanpc.com">
+      </div>
+      
+      
+      <div class="form-group">
+        <label for="instagram-url">URL de Instagram</label>
+        <input type="text" id="instagram-url" placeholder="Ej: https://instagram.com/tecnofix">
+      </div>
+      
+      <a href="javascript:void(0)" class="btn save-btn" id="save-settings">Guardar configuración</a>
+    </div>
+  </div>
+  <script src="script.js" defer></script>
+</body>
+</html>
